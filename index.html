@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <title>لندینگ وبلاگ مدرن</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Vazirmatn CDN (optional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light">
+  <!-- Skip links -->
+  <a class="skip-link" href="#main">رفتن به محتوا</a>
+
+  <!-- Header -->
+  <header class="header" role="banner">
+    <div class="brand">
+      <span class="logo">لوگو</span>
+      <h1 class="site-title">وبلاگ مدرن</h1>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" class="btn" aria-pressed="false">🌙 حالت تیره</button>
+    </div>
+  </header>
+
+  <!-- Layout -->
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" aria-label="نوار کناری">
+      <div class="sidebar-section">
+        <label for="search" class="label">جستجو</label>
+        <input id="search" type="search" placeholder="عبارت مورد نظر..." class="input search" aria-label="جستجو">
+      </div>
+
+      <div class="sidebar-section">
+        <span class="label">مرتب‌سازی</span>
+        <select id="sort" class="select" aria-label="مرتب‌سازی">
+          <option value="date_asc">تاریخ صعودی</option>
+          <option value="date_desc">تاریخ نزولی</option>
+          <option value="time_asc">زمان صعودی</option>
+          <option value="time_desc">زمان نزولی</option>
+        </select>
+      </div>
+
+      <div class="sidebar-section tips">
+        <p class="tip">با جستجو و مرتب‌سازی، نمایش پست‌ها را تغییر دهید.</p>
+      </div>
+    </aside>
+
+    <!-- Main content -->
+    <main id="main" class="content" role="main" aria-live="polite">
+      <div class="content-top">
+        <div class="content-meta">
+          <span id="viewingCount">نمایش ۴ پست</span>
+        </div>
+        <div class="content-controls">
+          <div class="control-group">
+            <label for="sortTop" class="sr-only">مرتب‌سازی</label>
+            <select id="sortTop" class="select">
+              <option value="date_asc">تاریخ صعودی</option>
+              <option value="date_desc">تاریخ نزولی</option>
+              <option value="time_asc">زمان صعودی</option>
+              <option value="time_desc">زمان نزولی</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Posts grid -->
+      <section class="posts-grid" aria-label="فهرست پست‌ها">
+        <!-- Post card 1 -->
+        <article class="post-card" data-date="2025-10-07" data-time="10:05" data-title="سلام دنیا" data-category="دسته‌بندی نشده" tabindex="0">
+          <div class="post-head">
+            <span class="category">دسته‌بندی نشده</span>
+            <span class="meta">۲ دقیقه پیش</span>
+          </div>
+          <h2 class="post-title">سلام دنیا!</h2>
+          <p class="post-excerpt">به وردپرس خوش آمدید. این یک نوشته نمونه است برای تست رابط کاربری.</p>
+          <div class="post-actions">
+            <button class="icon-btn" aria-label="پسندیدن">❤️ 12</button>
+            <button class="icon-btn" aria-label="دیدگاه‌ها">💬 3</button>
+            <button class="icon-btn" aria-label="ترند">🔥 5</button>
+          </div>
+        </article>
+
+        <!-- Post card 2 -->
+        <article class="post-card" data-date="2025-10-06" data-time="18:40" data-title="راهنمای شروع" data-category="آموزشی" tabindex="0">
+          <div class="post-head">
+            <span class="category">آموزشی</span>
+            <span class="meta">۴ ساعت پیش</span>
+          </div>
+          <h2 class="post-title">راهنمای شروع</h2>
+          <p class="post-excerpt">این پست مراحل راه‌اندازی اولیه پروژه را به‌صورت مختصر توضیح می‌دهد.</p>
+          <div class="post-actions">
+            <button class="icon-btn">❤️ 8</button>
+            <button class="icon-btn">💬 1</button>
+            <button class="icon-btn">🔥 2</button>
+          </div>
+        </article>
+
+        <!-- Post card 3 -->
+        <article class="post-card" data-date="2025-10-05" data-time="09:10" data-title="به‌روزرسانی‌ها" data-category="اخبار" tabindex="0">
+          <div class="post-head">
+            <span class="category">اخبار</span>
+            <span class="meta">دیروز</span>
+          </div>
+          <h2 class="post-title">به‌روزرسانی‌ها</h2>
+          <p class="post-excerpt">آخرین تغییرات و بهبودهای نسخه جدید در این پست معرفی شده است.</p>
+          <div class="post-actions">
+            <button class="icon-btn">❤️ 21</button>
+            <button class="icon-btn">💬 7</button>
+            <button class="icon-btn">🔥 9</button>
+          </div>
+        </article>
+
+        <!-- Post card 4 -->
+        <article class="post-card" data-date="2025-10-01" data-time="22:25" data-title="نکات طراحی" data-category="طراحی" tabindex="0">
+          <div class="post-head">
+            <span class="category">طراحی</span>
+            <span class="meta">۳ روز پیش</span>
+          </div>
+          <h2 class="post-title">نکات طراحی</h2>
+          <p class="post-excerpt">بهترین تمرین‌ها برای طراحی حرفه‌ای و مدرن رابط کاربری.</p>
+          <div class="post-actions">
+            <button class="icon-btn">❤️ 30</button>
+            <button class="icon-btn">💬 10</button>
+            <button class="icon-btn">🔥 12</button>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <!-- Floating actions -->
+  <div class="fab-group" aria-label="دکمه‌های شناور">
+    <button class="fab green" title="پست جدید">✏️</button>
+    <button class="fab amber" title="تنظیمات">⚙️</button>
+  </div>
+
+  <!-- Post modal -->
+  <div id="postModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close" aria-label="بستن">&times;</button>
+      <span class="category modal-category">دسته‌بندی نشده</span>
+      <h2 id="modalTitle" class="modal-title">سلام دنیا!</h2>
+      <p class="modal-meta">۲ دقیقه پیش</p>
+      <div class="modal-body">
+        <p>به وردپرس خوش آمدید. این اولین نوشته‌ی شماست. آن را ویرایش یا حذف کنید و نوشتن را آغاز کنید!</p>
+      </div>
+      <hr>
+      <h3 class="comments-title">دیدگاه‌ها</h3>
+      <div class="comment">
+        <strong>کاربر تستی</strong>
+        <p>این یک دیدگاه نمونه است.</p>
+      </div>
+      <label for="commentInput" class="sr-only">دیدگاه</label>
+      <textarea id="commentInput" placeholder="دیدگاه خود را بنویسید..." class="input"></textarea>
+      <button class="btn">ارسال دیدگاه</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
